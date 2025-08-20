@@ -77,6 +77,9 @@ These will be automatically loaded instead of plugin defaults.
 
 ---
 
-## 🌐 Coming Soon
+## 🌐 Available on WordPress.org
 
-You’ll be able to download it via the official [WordPress Plugin Repository](https://wordpress.org/plugins/) after submission and approval.
+Simple Sticky TOC is live on the official repository.  
+[Install from WordPress.org →](https://wordpress.org/plugins/simple-sticky-toc/)
+
+In your WP Admin: Plugins → Add New → search **“Simple Sticky TOC”** → Install → Activate.
